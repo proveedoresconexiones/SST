@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LOTOApp</string>
+    <string name="add_client">Add Client</string>
+    <string name="nit">NIT</string>
+    <string name="client_name">Client Name</string>
+    <string name="contact_name">Contact Name</string>
+    <string name="phone">Phone</string>
+    <string name="address">Address</string>
+    <string name="company_type">Company Type</string>
+    <string name="save">Save</string>
+    <string name="add_visit">Add Visit</string>
+    <string name="add_area">Add Area</string>
+    <string name="add">Add</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="generate_quote">Generate Quote</string>
+</resources>
