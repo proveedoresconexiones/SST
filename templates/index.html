@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lector de Cédula Colombiana</title>
+</head>
+<body>
+    <h1>Lector de Cédula Colombiana</h1>
+    <div>
+        <video id="video" width="100%" height="auto" style="border: 1px solid gray"></video>
+    </div>
+    <button id="startButton">Iniciar Escaneo</button>
+
+    <h2>Datos de la Cédula</h2>
+    <form id="cedulaForm">
+        <label for="document_number">Número de Documento:</label><br>
+        <input type="text" id="document_number" name="document_number"><br>
+
+        <label for="last_name">Primer Apellido:</label><br>
+        <input type="text" id="last_name" name="last_name"><br>
+
+        <label for="second_last_name">Segundo Apellido:</label><br>
+        <input type="text" id="second_last_name" name="second_last_name"><br>
+
+        <label for="first_name">Primer Nombre:</label><br>
+        <input type="text" id="first_name" name="first_name"><br>
+
+        <label for="middle_name">Segundo Nombre:</label><br>
+        <input type="text" id="middle_name" name="middle_name"><br>
+
+        <label for="gender">Género:</label><br>
+        <input type="text" id="gender" name="gender"><br>
+
+        <label for="birth_date">Fecha de Nacimiento:</label><br>
+        <input type="text" id="birth_date" name="birth_date"><br>
+
+        <label for="blood_type">Tipo de Sangre:</label><br>
+        <input type="text" id="blood_type" name="blood_type"><br>
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/@zxing/library@latest"></script>
+    <script src="{{ url_for('static', filename='scanner.js') }}"></script>
+</body>
+</html>
